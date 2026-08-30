@@ -467,7 +467,7 @@ foreach ($cart as $item) {
 
                         $image =
                             htmlspecialchars(
-                                $item['image'] ?? 'images/ring-1.jpg'
+                                $item['image'] ?? 'ring-1.jpg'
                             );
 
                         $price =

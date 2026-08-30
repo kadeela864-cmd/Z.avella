@@ -654,7 +654,7 @@ $whatsapp = "923237958455";
     <div class="hero-slide active">
 
         <img
-            src="images/model-1.jpg"
+            src="model-1.jpg"
             alt="ZAVELLA luxury jewellery model"
         >
 
@@ -704,7 +704,7 @@ $whatsapp = "923237958455";
     <div class="hero-slide">
 
         <img
-            src="images/model-2.jpg"
+            src="model-2.jpg"
             alt="ZAVELLA jewellery fashion model"
         >
 
@@ -747,7 +747,7 @@ $whatsapp = "923237958455";
     <div class="hero-slide">
 
         <img
-            src="images/model-3.jpg"
+            src="model-3.jpg"
             alt="ZAVELLA jewellery model"
         >
 
@@ -790,7 +790,7 @@ $whatsapp = "923237958455";
     <div class="hero-slide">
 
         <img
-            src="images/model-4.jpg"
+            src="model-4.jpg"
             alt="ZAVELLA luxury jewellery campaign"
         >
 
@@ -833,7 +833,7 @@ $whatsapp = "923237958455";
     <div class="hero-slide">
 
         <img
-            src="images/model-5.jpg"
+            src="model-5.jpg"
             alt="ZAVELLA luxury jewellery model"
         >
 
@@ -876,7 +876,7 @@ $whatsapp = "923237958455";
     <div class="hero-slide">
 
         <img
-            src="images/model-6.jpg"
+            src="model-6.jpg"
             alt="ZAVELLA jewellery editorial model"
         >
 
@@ -919,7 +919,7 @@ $whatsapp = "923237958455";
     <div class="hero-slide">
 
         <img
-            src="images/model-7.jpg"
+            src="model-7.jpg"
             alt="ZAVELLA premium jewellery model"
         >
 
@@ -962,7 +962,7 @@ $whatsapp = "923237958455";
     <div class="hero-slide">
 
         <img
-            src="images/model-8.jpg"
+            src="model-8.jpg"
             alt="ZAVELLA luxury jewellery collection"
         >
 
@@ -1076,7 +1076,7 @@ $whatsapp = "923237958455";
         >
 
             <img
-                src="images/rings.jpg"
+                src="rings.jpg"
                 alt="ZAVELLA Rings"
                 loading="lazy"
             >
@@ -1104,7 +1104,7 @@ $whatsapp = "923237958455";
         >
 
             <img
-                src="images/earings.jpg"
+                src="earings.jpg"
                 alt="ZAVELLA Earrings"
                 loading="lazy"
             >
@@ -1132,7 +1132,7 @@ $whatsapp = "923237958455";
         >
 
             <img
-                src="images/bracelets.jpg"
+                src="bracelets.jpg"
                 alt="ZAVELLA Bracelets"
                 loading="lazy"
             >
@@ -1159,7 +1159,7 @@ $whatsapp = "923237958455";
         >
 
             <img
-                src="images/necklace.jpg"
+                src="necklace.jpg"
                 alt="ZAVELLA necklaces"
                 loading="lazy"
             >

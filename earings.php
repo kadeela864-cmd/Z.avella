@@ -79,7 +79,7 @@ session_start();
             padding: 50px 20px;
             background:
                 linear-gradient(rgba(59,36,24,0.72), rgba(59,36,24,0.72)),
-                url("images/earings.jpg") center/cover no-repeat;
+                url("earings.jpg") center/cover no-repeat;
         }
 
         .hero-content h1 {
@@ -357,7 +357,7 @@ session_start();
         <!-- PRODUCT 1 -->
         <div class="product-card">
             <div class="product-image">
-                <img src="images/earings1.jpg" alt="Golden Earrings">
+                <img src="earings1.jpg" alt="Golden Earrings">
             </div>
 
             <div class="product-info">
@@ -374,7 +374,7 @@ session_start();
         <!-- PRODUCT 2 -->
         <div class="product-card">
             <div class="product-image">
-                <img src="images/earings2.jpg" alt="Pearl Earrings">
+                <img src="earings2.jpg" alt="Pearl Earrings">
             </div>
 
             <div class="product-info">
@@ -391,7 +391,7 @@ session_start();
         <!-- PRODUCT 3 -->
         <div class="product-card">
             <div class="product-image">
-                <img src="images/earings3.jpg" alt="Floral Earrings">
+                <img src="earings3.jpg" alt="Floral Earrings">
             </div>
 
             <div class="product-info">
@@ -408,7 +408,7 @@ session_start();
         <!-- PRODUCT 4 -->
         <div class="product-card">
             <div class="product-image">
-                <img src="images/earings4.jpg" alt="Crystal Earrings">
+                <img src="earings4.jpg" alt="Crystal Earrings">
             </div>
 
             <div class="product-info">
@@ -425,7 +425,7 @@ session_start();
         <!-- PRODUCT 5 -->
         <div class="product-card">
             <div class="product-image">
-                <img src="images/earings5.jpg" alt="Rose Gold Earrings">
+                <img src="earings5.jpg" alt="Rose Gold Earrings">
             </div>
 
             <div class="product-info">
@@ -442,7 +442,7 @@ session_start();
         <!-- PRODUCT 6 -->
         <div class="product-card">
             <div class="product-image">
-                <img src="images/earings6.jpg" alt="Minimal Earrings">
+                <img src="earings6.jpg" alt="Minimal Earrings">
             </div>
 
             <div class="product-info">
@@ -459,7 +459,7 @@ session_start();
         <!-- PRODUCT 7 -->
         <div class="product-card">
             <div class="product-image">
-                <img src="images/earings7.jpg" alt="Statement Earrings">
+                <img src="earings7.jpg" alt="Statement Earrings">
             </div>
 
             <div class="product-info">
@@ -476,7 +476,7 @@ session_start();
         <!-- PRODUCT 8 -->
         <div class="product-card">
             <div class="product-image">
-                <img src="images/earings8.jpg" alt="Classic Earrings">
+                <img src="earings8.jpg" alt="Classic Earrings">
             </div>
 
             <div class="product-info">

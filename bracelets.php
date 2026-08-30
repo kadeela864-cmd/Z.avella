@@ -14,56 +14,56 @@ $products = [
     [
         "name" => "Golden Charm Bracelet",
         "price" => 3499,
-        "image" => "images/bracelet-1.jpg",
+        "image" => "bracelet-1.jpg",
         "description" => "Elegant golden bracelet designed for effortless everyday luxury."
     ],
 
     [
         "name" => "Pearl Glow Bracelet",
         "price" => 3999,
-        "image" => "images/bracelet-2.jpg",
+        "image" => "bracelet-2.jpg",
         "description" => "A delicate pearl-inspired bracelet for a graceful feminine look."
     ],
 
     [
         "name" => "Classic Chain Bracelet",
         "price" => 4299,
-        "image" => "images/bracelet-3.jpg",
+        "image" => "bracelet-3.jpg",
         "description" => "Minimal chain design that beautifully complements every outfit."
     ],
 
     [
         "name" => "Crystal Luxe Bracelet",
         "price" => 4599,
-        "image" => "images/bracelet-4.jpg",
+        "image" => "bracelet-4.jpg",
         "description" => "Sparkling crystal details created for special occasions."
     ],
 
     [
         "name" => "Elegant Cuff Bracelet",
         "price" => 4999,
-        "image" => "images/bracelet-5.jpg",
+        "image" => "bracelet-5.jpg",
         "description" => "A statement cuff bracelet with a sophisticated luxury finish."
     ],
 
     [
         "name" => "Rose Gold Bracelet",
         "price" => 3799,
-        "image" => "images/bracelet-6.jpg",
+        "image" => "bracelet-6.jpg",
         "description" => "Soft rose-gold inspired tones for a modern elegant appearance."
     ],
 
     [
         "name" => "Signature Bracelet",
         "price" => 5299,
-        "image" => "images/bracelet-7.jpg",
+        "image" => "bracelet-7.jpg",
         "description" => "A signature Zavella piece designed to stand out beautifully."
     ],
 
     [
         "name" => "Timeless Pearl Chain",
         "price" => 4499,
-        "image" => "images/bracelet-8.jpg",
+        "image" => "bracelet-8.jpg",
         "description" => "Classic pearl and chain styling with a timeless luxury feel."
     ]
 
@@ -114,7 +114,7 @@ body {
             rgba(255,255,255,0.68),
             rgba(255,255,255,0.68)
         ),
-        url("images/bracelet-banner.jpg");
+        url("bracelet-banner.jpg");
 
     background-size: cover;
     background-position: center;
@@ -557,7 +557,7 @@ Bestseller
 src="<?php echo htmlspecialchars($product['image']); ?>"
 alt="<?php echo htmlspecialchars($product['name']); ?>"
 loading="lazy"
-onerror="this.src='images/bracelet-1.jpg';"
+onerror="this.src='bracelet-1.jpg';"
 >
 
 </div>

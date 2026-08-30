@@ -565,7 +565,7 @@ $whatsapp = "923237958455";
 <section class="about-hero">
 
     <img
-        src="images/about-hero.jpg"
+        src="about-hero.jpg"
         alt="ZAVELLA luxury jewellery"
     >
 
@@ -632,7 +632,7 @@ $whatsapp = "923237958455";
     <div class="about-story-image">
 
         <img
-            src="images/about-story.jpg"
+            src="about-story.jpg"
             alt="ZAVELLA jewellery craftsmanship"
             loading="lazy"
         >

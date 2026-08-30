@@ -84,7 +84,7 @@ session_start();
                     rgba(59,36,24,0.72),
                     rgba(59,36,24,0.72)
                 ),
-                url("images/model-5") center/cover no-repeat;
+                url("model-5") center/cover no-repeat;
         }
 
         .hero-content h1 {
@@ -390,7 +390,7 @@ session_start();
         <div class="product-card">
 
             <div class="product-image">
-                <img src="images/necklace1.jpg"
+                <img src="necklace1.jpg"
                      alt="Golden Classic Necklace">
             </div>
 
@@ -419,7 +419,7 @@ session_start();
         <div class="product-card">
 
             <div class="product-image">
-                <img src="images/necklace2.jpg"
+                <img src="necklace2.jpg"
                      alt="Pearl Necklace">
             </div>
 
@@ -448,7 +448,7 @@ session_start();
         <div class="product-card">
 
             <div class="product-image">
-                <img src="images/necklace3.jpg"
+                <img src="necklace3.jpg"
                      alt="Heart Necklace">
             </div>
 
@@ -477,7 +477,7 @@ session_start();
         <div class="product-card">
 
             <div class="product-image">
-                <img src="images/necklace4.jpg"
+                <img src="necklace4.jpg"
                      alt="Crystal Necklace">
             </div>
 
@@ -506,7 +506,7 @@ session_start();
         <div class="product-card">
 
             <div class="product-image">
-                <img src="images/necklace5.jpg"
+                <img src="necklace5.jpg"
                      alt="Rose Gold Necklace">
             </div>
 
@@ -535,7 +535,7 @@ session_start();
         <div class="product-card">
 
             <div class="product-image">
-                <img src="images/necklace6.jpg"
+                <img src="necklace6.jpg"
                      alt="Minimal Necklace">
             </div>
 
@@ -564,7 +564,7 @@ session_start();
         <div class="product-card">
 
             <div class="product-image">
-                <img src="images/necklace7.jpg"
+                <img src="necklace7.jpg"
                      alt="Statement Necklace">
             </div>
 
@@ -593,7 +593,7 @@ session_start();
         <div class="product-card">
 
             <div class="product-image">
-                <img src="images/necklace8.jpg"
+                <img src="necklace8.jpg"
                      alt="Layered Necklace">
             </div>
 

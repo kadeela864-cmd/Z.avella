@@ -847,7 +847,7 @@ $grandTotal =
                 $image =
                     htmlspecialchars(
                         $item['image']
-                        ?? 'images/ring-1.jpg'
+                        ?? 'ring-1.jpg'
                     );
 
                 $price =
